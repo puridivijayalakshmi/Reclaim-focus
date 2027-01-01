@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Reclaim Focus</string>
+    <string name="accessibility_service_description">Detects and blocks YouTube Shorts, Instagram Reels, and non-study YouTube channels during focus sessions.</string>
+</resources>
